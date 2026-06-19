@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "nombre": "Colchón Practicuna 97 x 65 x 10",
+        "categoria": "Practicuna",
+        "descripcion": "Fabricado en espuma de poliuretano de alta calidad (22 kg/m³), ofrece la firmeza justa que el descanso de tu bebé necesita, acompañando cada siesta y cada noche con estabilidad y confort.",
+        "precio": 49560,
+        "medida": "97 x 65 cm",
+        "imagen": "./img/practicuna-soft.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Colchón Practicuna 100 x 70 x 10",
+        "categoria": "Practicuna",
+        "descripcion": "Fabricado en espuma de poliuretano de alta calidad (22 kg/m³), ofrece la firmeza justa que el descanso de tu bebé necesita, acompañando cada siesta y cada noche con estabilidad y confort.",
+        "precio": 52650,
+        "medida": "100 x 70 cm",
+        "imagen": "./img/practicuna-premium.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Colchón Cuna 120 x 60 x 10",
+        "categoria": "Cuna",
+        "descripcion": "Fabricado en espuma de poliuretano de alta calidad (22 kg/m³), ofrece la firmeza justa que el descanso de tu bebé necesita, acompañando cada siesta y cada noche con estabilidad y confort.",
+        "precio": 64990,
+        "medida": "120 x 60 cm",
+        "imagen": "./img/cuna-clasico.png"
+    },
+    {
+        "id": 4,
+        "nombre": "Colchón Cuna 120 x 60 x 12",
+        "categoria": "Cuna",
+        "descripcion": "Fabricado en espuma de poliuretano de alta calidad (22 kg/m³), ofrece la firmeza justa que el descanso de tu bebé necesita, acompañando cada siesta y cada noche con estabilidad y confort.",
+        "precio": 71990,
+        "medida": "120 x 60 cm",
+        "imagen": "./img/cuna-premium.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Colchón Cuna Funcional 140 x 80 x 10",
+        "categoria": "CunaFuncional",
+        "descripcion": "Fabricado en espuma de poliuretano de alta calidad (22 kg/m³), ofrece la firmeza justa que el descanso de tu bebé necesita, acompañando cada siesta y cada noche con estabilidad y confort.",
+        "precio": 89990,
+        "medida": "140 x 80 cm",
+        "imagen": "./img/cuna-funcional-comfort.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Colchón Cuna Funcional 140 x 80 x 12",
+        "categoria": "CunaFuncional",
+        "descripcion": "Fabricado en espuma de poliuretano de alta calidad (22 kg/m³), ofrece la firmeza justa que el descanso de tu bebé necesita, acompañando cada siesta y cada noche con estabilidad y confort.",
+        "precio": 96990,
+        "medida": "140 x 80 cm",
+        "imagen": "./img/cuna-funcional-deluxe.png"
+    }
+]

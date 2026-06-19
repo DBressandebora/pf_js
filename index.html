@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BeD Colchones</title>
+
+<link rel="stylesheet" href="./css/style.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+
+<header class="hero">
+
+    <h1>Bed Colchones</h1>
+
+    <p>
+        Colchones infantiles diseñados para acompañar los sueños más dulces.
+    </p>
+
+</header>
+
+<main>
+
+    <section class="buscador">
+
+        <input
+            type="text"
+            id="inputBusqueda"
+            placeholder="Buscar colchoncito"
+        >
+
+    </section>
+
+    <section class="filtros">
+
+        <button class="btn-filtro" data-categoria="Todos">
+            Todos
+        </button>
+
+        <button class="btn-filtro" data-categoria="Practicuna">
+            Colcón Practicuna
+        </button>
+
+        <button class="btn-filtro" data-categoria="Cuna">
+            Colcón Cuna
+        </button>
+
+        <button class="btn-filtro" data-categoria="CunaFuncional">
+            Colcón Cuna Funcional
+        </button>
+
+    </section>
+
+    <section>
+
+        <h2 class="titulo-seccion">
+            Nuestros colchoncitos
+        </h2>
+
+        <div id="contenedorProductos" class="productos"></div>
+    </section>
+
+    <section class="carrito-container">
+        <div class="carrito-header">
+            <h2>Carrito</h2>
+
+            <button id="btnVaciar">
+                Vaciar carrito
+            </button>
+
+        </div>
+        <div id="contenedorCarrito">
+        </div>
+
+        <div class="total-container">
+            <h3 id="totalCompra">
+                Total: $0
+            </h3>
+            <button id="btnFinalizar">
+                Finalizar compra
+            </button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto Final JavaScript - Bed Colchones</p>
+</footer>
+
+<script src="./js/funciones.js"></script>
+<script src="./js/main.js"></script>
+
+</body>
+</html>
